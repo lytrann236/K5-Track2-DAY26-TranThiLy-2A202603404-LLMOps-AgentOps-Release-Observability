@@ -18,6 +18,15 @@
       "commit_message": "v2: Bo sung quy tac phan loai priority (P1/P2/P3), dieu kien escalate va vi du minh hoa",
       "created_at": "2026-12-12T08:54:11+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:e01b37a485ecc9b1",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-12T09:00:26+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T08:54:18+00:00",
       "reason": "release rel-8f08999f26: PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T09:00:32+00:00",
+      "reason": "release rel-7116833bb2: override (emergency-promotion-v1) - Sales yeu cau phat hanh gap trong dem theo yeu cau tai chinh (INC-20261212)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T09:00:35+00:00",
+      "reason": "rollback: Hotfix v3 giam max_tokens gay cat output va hong JSON nghiem trong (INC-20261212)"
     }
   ]
 }
