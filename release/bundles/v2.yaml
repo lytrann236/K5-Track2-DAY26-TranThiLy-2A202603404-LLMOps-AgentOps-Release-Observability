@@ -1,5 +1,5 @@
 name: logix-ops-triage
-description: Trợ lý phân loại ticket vận hành LogiX-VN — bản cải tiến quy tắc priority và escalate.
+description: Trợ lý phân loại ticket vận hành LogiX-VN — bản cải tiến quy tắc phân loại priority và escalate.
 commit_message: "v2: Bo sung quy tac phan loai priority (P1/P2/P3), dieu kien escalate va vi du minh hoa"
 model: logix-mini
 params:
