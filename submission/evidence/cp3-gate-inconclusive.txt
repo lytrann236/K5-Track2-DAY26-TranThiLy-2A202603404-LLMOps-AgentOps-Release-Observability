@@ -1,0 +1,4 @@
+
+GATE (gate-v1): INCONCLUSIVE
+  - baseline: số mẫu n=5 < min_samples=15
+  - candidate: số mẫu n=5 < min_samples=15
